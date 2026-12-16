@@ -8,7 +8,7 @@ This folder contains the raw dataset used for the **Superstore Sales Analysis** 
 - **Created/Uploaded by:** Vivek Chowdhury
 - **Data Type:** Raw Data
 - **Format:** CSV / Excel (as downloaded)
-- -**Dataset Link** https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+- **Dataset Link** https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 ## 📌 About the Dataset
 
 The dataset contains historical superstore sales information, including details about 
