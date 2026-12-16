@@ -11,10 +11,9 @@ This folder contains the raw dataset used for the **Superstore Sales Analysis** 
 - **Dataset Link** https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 ## 📌 About the Dataset
 
-The dataset contains historical superstore sales information, including details about
-Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer,ID,Customer,Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+The dataset contains historical superstore sales information, including details about   Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer,ID,Customer,Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
 
-##It will be used to perform data cleaning, exploratory data analysis (EDA), and business performance analysis##
+It will be used to perform data cleaning, exploratory data analysis (EDA), and business performance analysis
 
 ## 🎯 Purpose
 
