@@ -1,4 +1,4 @@
-# 🧹 Excel Data Cleaning – Superstore Sales Analysis
+# 🧹 Excel Data Cleaning – Superstore-Sales-Analysis
 
 ## 📌 Overview
 This folder contains the cleaned Superstore Sales dataset prepared using Microsoft Excel as part of the Superstore Sales Analysis project.
