@@ -102,5 +102,5 @@ The analysis provides insights into sales trends, profitability, customer segmen
 ## 📸 Dashboard Preview
 
 <p align="center">
-  <img src="images/dashboard.webp" width="100%" alt="Superstore Sales Dashboard">
+  <img src="images/Excel%20Dashboard.png" width="100%" alt="Superstore Sales Dashboard">
 </p>
