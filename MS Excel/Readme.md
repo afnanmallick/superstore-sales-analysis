@@ -101,4 +101,4 @@ The analysis provides insights into sales trends, profitability, customer segmen
 
 ## 📸 Dashboard Preview
 
-<p align="center">   <img src="https://raw.githubusercontent.com/afnanmallick/superstore-sales-analysis/main/Excel%20Dashboard.png" alt="Superstore Sales Analysis Dashboard" width="100%"> </p>
+<p align="center">   <img src="https://github.com/afnanmallick/superstore-sales-analysis/blob/main/MS%20Excel/Excel%20Dashboard.png" alt="Superstore Sales Analysis Dashboard" width="100%"> </p>
