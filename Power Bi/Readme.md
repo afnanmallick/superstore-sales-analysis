@@ -95,3 +95,12 @@ DIVIDE(
 **Power BI Dashboard: Completed**
 
 This project demonstrates practical Power BI skills through interactive visualizations, business performance metrics, and sales analysis.
+
+
+## 📊 Power BI Dashboard Preview
+
+<p align="center">
+  <img src="Superstore%20Power%20Bi%20Dashboard.png"
+       alt="Superstore Power BI Dashboard"
+       width="100%">
+</p>
