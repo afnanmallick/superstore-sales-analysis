@@ -1,6 +1,8 @@
 # 📊 Superstore Sales Analysis
 
-\<p align="center">   \<b>End-to-End Data Analytics Project using Microsoft Excel, PostgreSQL & Power BI\</b> \</p>
+<p align="center">
+  <b>End-to-End Data Analytics Project using Microsoft Excel, PostgreSQL & Power BI</b>
+</p>
 
 ## 📌 Project Overview
 
@@ -30,8 +32,6 @@ The main objective is to transform raw sales data into meaningful business insig
 - **Data Type:** Retail Sales and Transactional Data
 
 ### Dataset Columns
-
-The dataset contains the following columns:
 
 - Row ID
 - Order ID
@@ -112,9 +112,9 @@ An interactive Excel dashboard was developed using Pivot Charts, KPI Cards, and 
 
 ### Excel Dashboard Preview
 
-\<p align="center">
-&#x20; \<img src="Excel%20Dashboard.png" width="100%" alt="Superstore Excel Dashboard">
-\</p>
+<p align="center">
+  <img src="MS%20Excel/Excel%20Dashboard.png" width="100%" alt="Superstore Excel Dashboard">
+</p>
 
 ---
 
@@ -158,23 +158,27 @@ A total of 10 business questions were explored using SQL.
 - Conditional Filtering
 - Data Aggregation
 
+### SQL Project File
+
+The SQL folder contains the complete SQL analysis documentation and the PDF file with SQL queries.
+
 ---
 
 # 3️⃣ Microsoft Power BI Dashboard
 
 ## 📊 Interactive Dashboard Development
 
-An interactive Power BI dashboard was developed to visualize Superstore business performance and provide insights through different charts, KPI cards, maps, and slicers.
+An interactive Power BI dashboard was developed to visualize Superstore business performance through charts, KPI cards, maps, and interactive slicers.
 
 ## 📌 Key Performance Indicators (KPIs)
 
-| KPI            |   Value |
-| -------------- | ------: |
-| Total Sales    |   2.30M |
-| Total Profit   | 286.41K |
-| Total Quantity |     38K |
-| Total Orders   |   5.01K |
-| Profit Margin  |  12.47% |
+| KPI | Value |
+|---|---:|
+| Total Sales | 2.30M |
+| Total Profit | 286.41K |
+| Total Quantity | 38K |
+| Total Orders | 5.01K |
+| Profit Margin | 12.47% |
 
 ## 📈 Dashboard Visualizations
 
@@ -213,11 +217,9 @@ DIVIDE(
 
 ### Power BI Dashboard Preview
 
-\<p align="center">
-&#x20; \<img src="Power%20Bi/Superstore%20Power%20Bi%20Dashboard.png"
-&#x20;      width="100%"
-&#x20;      alt="Superstore Power BI Dashboard">
-\</p>
+<p align="center">
+  <img src="Power%20Bi/Superstore%20Power%20Bi%20Dashboard.png" width="100%" alt="Superstore Power BI Dashboard">
+</p>
 
 ---
 
@@ -256,19 +258,24 @@ DIVIDE(
 ```text
 Superstore-Sales-Analysis/
 │
-├── data/
-│   ├── Superstore.csv
-│   └── README.md
+├── Data/
+│   ├── Readme.md
+│   └── raw_superstore_data.csv
 │
-├── SQL/
-│   ├── README.md
-│   └── Superstore_Analysis.sql
+├── MS Excel/
+│   ├── Excel Dashboard.png
+│   ├── Readme.md
+│   ├── cleaned_superstore_data.xlsx
+│   └── superstore_dashboard.xlsx
 │
 ├── Power Bi/
-│   ├── README.md
-│   └── Superstore Power Bi Dashboard.png
+│   ├── Readme.md
+│   ├── Superstore Power Bi Dashboard.png
+│   └── Superstore Sales Dashboard.pbix
 │
-├── Excel Dashboard.png
+├── SQL/
+│   ├── Readme.md
+│   └── Superstore SQL Queries.pdf
 │
 └── README.md
 ```
@@ -277,14 +284,14 @@ Superstore-Sales-Analysis/
 
 ## 🚀 Project Status
 
-**Excel Analysis:** Completed
-**PostgreSQL Analysis:** Completed
-**Power BI Dashboard:** Completed
+- **Excel Analysis:** Completed
+- **PostgreSQL Analysis:** Completed
+- **Power BI Dashboard:** Completed
 
 This project demonstrates an end-to-end data analytics workflow, from raw data cleaning and SQL analysis to interactive dashboard development.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Turning Raw Data into Meaningful Insights! 📊\</b>
-\</p>
+<p align="center">
+  <b>Turning Raw Data into Meaningful Insights! 📊</b>
+</p>
